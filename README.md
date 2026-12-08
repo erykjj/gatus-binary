@@ -16,7 +16,7 @@ the response time, the certificate expiration, the body and many others.
 checks can be paired with alerting via Slack, Teams, PagerDuty, Discord,
  Twilio and many more.
 
-# Why this repo?
+## Why this repo?
 
 Because the Gatus project does not provide compiled binaries, but requires you to have the Golang toolchain installed to build from source.
 
