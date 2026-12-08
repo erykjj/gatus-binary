@@ -1,3 +1,5 @@
+[![Static Badge](https://img.shields.io/badge/releases-orange?style=plastic&logo=rss&logoColor=orange&color=black)](https://github.com/erykjj/gatus-binary/releases.atom)
+
 # gatus-binary
 
 Automated build of https://github.com/TwiN/gatus for Linux.
