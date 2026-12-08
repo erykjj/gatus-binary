@@ -16,6 +16,12 @@ the response time, the certificate expiration, the body and many others.
 checks can be paired with alerting via Slack, Teams, PagerDuty, Discord,
  Twilio and many more.
 
+# Why this repo?
+
+Because the Gatus project does not provide compiled binaries, but requires you to have the Golang toolchain installed to build from source.
+
+This repository automatically checks for new upstream releases and compiles static Linux binaries (amd64 and arm64) using GitHub Actions, so you can download and run Gatus without installing Go (or Docker).
+
 ## Downloads
 
 Binaries for Linux amd64 and arm64 are available on the [Releases](https://github.com/erykjj/gatus-binary/releases) page. Each release includes:
