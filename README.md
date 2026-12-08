@@ -26,8 +26,9 @@ This repository automatically checks for new upstream releases and compiles stat
 
 Binaries for Linux amd64 and arm64 are available on the [Releases](https://github.com/erykjj/gatus-binary/releases) page. Each release includes:
 
-- `gatus-linux-amd64` — static binary for x86_64
-- `gatus-linux-arm64` — static binary for ARM64
+- [`gatus-linux-amd64`](https://github.com/erykjj/gatus-binary/releases/latest/download/gatus-linux-amd64)
+ — static binary for x86_64
+- [`gatus-linux-arm64`](https://github.com/erykjj/gatus-binary/releases/latest/download/gatus-linux-arm64) — static binary for ARM64
 - `gatus-source-vX.Y.Z.zip` — full source at the corresponding upstream tag
 
 ## Usage
